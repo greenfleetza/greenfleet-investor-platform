@@ -1,7 +1,7 @@
 'use client'
 import { useState, useCallback, useMemo } from 'react'
 import {
-  PLATFORMS, PRESETS, calculateScenario, fmtRand, fmtPct,
+  PLATFORMS, PRESETS, WRAP_REVENUE_PER_SCOOTER, calculateScenario, fmtRand, fmtPct,
   ScenarioInputs, LOAN, COSTS,
 } from './data'
 import {
